@@ -78,3 +78,7 @@ ejecucion_id,disparador,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,in
 46259540390,schedule,cenace_pend_mda,2026-11-29T11:54:50+00:00,2026-11-29T11:54:56+00:00,5.91,exito,1152,1,
 46259540390,schedule,cenace_pend_mda_manana,2026-11-29T11:54:56+00:00,2026-11-29T11:54:58+00:00,1.6,omitido,0,1,ValueError: Respuesta sin valores (status=ZERO_RESULTS); guardada en 115450Z_mda_manana_g0.json.gz
 46259540390,schedule,banxico_fix,2026-11-29T11:54:58+00:00,2026-11-29T11:55:00+00:00,2.36,exito,7,1,
+46430248447,schedule,inegi_inpp_construccion,2026-11-30T13:37:49+00:00,2026-11-30T13:38:00+00:00,10.52,exito,4136,1,
+46430248447,schedule,cenace_pend_mda,2026-11-30T13:38:00+00:00,2026-11-30T13:38:04+00:00,3.86,exito,1152,1,
+46430248447,schedule,cenace_pend_mda_manana,2026-11-30T13:38:04+00:00,2026-11-30T13:38:05+00:00,1.71,omitido,0,1,ValueError: Respuesta sin valores (status=ZERO_RESULTS); guardada en 133749Z_mda_manana_g0.json.gz
+46430248447,schedule,banxico_fix,2026-11-30T13:38:05+00:00,2026-11-30T13:38:08+00:00,2.49,exito,6,1,
