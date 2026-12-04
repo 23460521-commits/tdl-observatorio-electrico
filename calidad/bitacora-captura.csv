@@ -90,3 +90,7 @@ ejecucion_id,disparador,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,in
 47017973668,schedule,cenace_pend_mda,2026-12-03T02:14:00+00:00,2026-12-03T02:14:04+00:00,4.07,exito,1440,1,
 47017973668,schedule,cenace_pend_mda_manana,2026-12-03T02:14:04+00:00,2026-12-03T02:14:08+00:00,3.68,exito,288,1,
 47017973668,schedule,banxico_fix,2026-12-03T02:14:08+00:00,2026-12-03T02:14:11+00:00,2.55,exito,8,1,
+47265182363,schedule,inegi_inpp_construccion,2026-12-04T04:15:45+00:00,2026-12-04T04:15:45+00:00,0.0,omitido,0,0,RuntimeError: INEGI se captura los lunes (indice mensual); hoy no toca
+47265182363,schedule,cenace_pend_mda,2026-12-04T04:15:45+00:00,2026-12-04T04:15:49+00:00,3.84,exito,1440,1,
+47265182363,schedule,cenace_pend_mda_manana,2026-12-04T04:15:49+00:00,2026-12-04T04:15:53+00:00,3.59,exito,288,1,
+47265182363,schedule,banxico_fix,2026-12-04T04:15:53+00:00,2026-12-04T04:15:55+00:00,2.17,exito,9,1,
