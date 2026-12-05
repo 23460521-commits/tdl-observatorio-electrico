@@ -15,11 +15,11 @@
     ]
   },
   "banxico_sie": {
-    "registros_bronce": 2644,
-    "registros_plata": 2495,
+    "registros_bronce": 2652,
+    "registros_plata": 2496,
     "registros_cuarentena": 0,
-    "duplicados_identicos_colapsados": 149,
-    "pct_aceptado": 94.36,
+    "duplicados_identicos_colapsados": 156,
+    "pct_aceptado": 94.12,
     "cuarentena_por_motivo": []
   },
   "cobertura": {
@@ -28,7 +28,7 @@
     "ciudades": 47,
     "series": 188,
     "fix_desde": "2017-01-02",
-    "fix_hasta": "2026-12-03",
+    "fix_hasta": "2026-12-04",
     "oro_desde": "2004-01-01",
     "oro_filas": 51512
   },
@@ -67,13 +67,13 @@
       "revision": "fix_dias_habiles_cubiertos",
       "ok": true,
       "grave": false,
-      "detalle": "94 de 2589 dias de lunes a viernes sin FIX (3.6%; los festivos bancarios no tienen FIX)"
+      "detalle": "94 de 2590 dias de lunes a viernes sin FIX (3.6%; los festivos bancarios no tienen FIX)"
     },
     {
       "revision": "tablas_no_vacias",
       "ok": true,
       "grave": true,
-      "detalle": "inpp=71788 filas, fix=2495 filas"
+      "detalle": "inpp=71788 filas, fix=2496 filas"
     }
   ],
   "salidas": [
@@ -84,8 +84,8 @@
     },
     {
       "archivo": "data/plata/fix_diario.csv",
-      "filas": 3623,
-      "sha256": "6e1eaefae90158ac980dcc0717999fd09c88be7b6c81008095f3859bf96ee3bc"
+      "filas": 3624,
+      "sha256": "290fa7a313ba52a6272f32495fcf51cc540d69270a12a1eaa0ad29cf0a909fcb"
     },
     {
       "archivo": "data/cuarentena/inegi_inpp.csv",
