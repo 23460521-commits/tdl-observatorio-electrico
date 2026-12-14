@@ -1,47 +1,47 @@
 fecha,ciudad_id,ciudad,estado,region,var_anual_general,var_anual_mano_obra,var_anual_maquinaria,var_anual_materiales,lugar,var_anual_nacional,supera_nacional
-2026-10-01,veracruz,Veracruz,Veracruz,Sur,10.364156,6.362651,2.93,10.893236,1,6.04602,True
-2026-10-01,chihuahua,Chihuahua,Chihuahua,Norte,10.083693,17.966577,1.657288,9.163404,2,6.04602,True
-2026-10-01,cortazar,Cortazar,Guanajuato,Centro,9.301153,11.032702,3.076923,9.127583,3,6.04602,True
-2026-10-01,tampico,Tampico,Tamaulipas,Norte,8.840321,4.548529,11.939233,9.355764,4,6.04602,True
-2026-10-01,queretaro,Querétaro,Querétaro,Centro,8.673296,10.654361,1.95122,8.473232,5,6.04602,True
-2026-10-01,tepatitlan,Tepatitlán,Jalisco,Centro Norte,8.626081,3.041564,2.083333,9.349039,6,6.04602,True
-2026-10-01,tulancingo,Tulancingo,Hidalgo,Centro,8.309039,16.929593,15.698925,7.219004,7,6.04602,True
-2026-10-01,durango,Durango,Durango,Centro Norte,7.436459,8.916143,0.0,7.301554,8,6.04602,True
-2026-10-01,cordoba,Córdoba,Veracruz,Sur,7.375315,5.18706,2.0,7.671965,9,6.04602,True
-2026-10-01,torreon,Torreón,Coahuila,Norte,7.345666,4.5285,-0.051689,7.734758,10,6.04602,True
-2026-10-01,puebla,Puebla,Puebla,Centro,7.242388,9.529297,7.345285,6.962594,11,6.04602,True
-2026-10-01,leon,León,Guanajuato,Centro,7.186056,7.114429,8.94473,7.184026,12,6.04602,True
-2026-10-01,aguascalientes,Aguascalientes,Aguascalientes,Centro Norte,7.089849,6.65,3.209,7.167661,13,6.04602,True
-2026-10-01,san_luis_potosi,San Luis Potosí,San Luis Potosí,Centro Norte,6.98407,6.371335,0.0,7.104396,14,6.04602,True
-2026-10-01,colima,Colima,Colima,Centro Norte,6.327903,2.168132,3.095238,6.855967,15,6.04602,True
-2026-10-01,toluca,Toluca,Estado de México,Centro,6.191675,0.0,-0.301724,6.994589,16,6.04602,True
-2026-10-01,tapachula,Tapachula,Chiapas,Sur,6.063054,0.0,4.219577,6.816976,17,6.04602,True
-2026-10-01,iguala,Iguala,Guerrero,Sur,6.035743,0.0,3.730442,6.784446,18,6.04602,False
-2026-10-01,matamoros,Matamoros,Tamaulipas,Norte,5.96534,5.302155,2.982062,6.06608,19,6.04602,False
-2026-10-01,jacona,Jacona,Michoacán,Centro Norte,5.879082,1.147016,7.843137,6.443667,20,6.04602,False
-2026-10-01,san_andres_tuxtla,San Andrés Tuxtla,Veracruz,Sur,5.854979,7.58918,5.984294,5.645601,21,6.04602,False
-2026-10-01,tehuantepec,Tehuantepec,Oaxaca,Sur,5.760469,4.264706,2.462121,5.961999,22,6.04602,False
-2026-10-01,hermosillo,Hermosillo,Sonora,Norte,5.740192,0.0,7.178466,6.496524,23,6.04602,False
-2026-10-01,monterrey,Monterrey,Nuevo León,Norte,5.672734,10.399565,1.456955,5.120686,24,6.04602,False
-2026-10-01,fresnillo,Fresnillo,Zacatecas,Centro Norte,5.663996,8.081217,4.232804,5.3796,25,6.04602,False
-2026-10-01,ciudad_jimenez,Ciudad Jiménez,Chihuahua,Norte,5.511492,5.403555,-0.301356,5.560404,26,6.04602,False
-2026-10-01,ciudad_de_mexico_am,Ciudad de México (AM),Ciudad de México,Centro,5.501871,3.075882,-0.097852,5.837273,27,6.04602,False
-2026-10-01,ciudad_acuna,Ciudad Acuña,Coahuila,Norte,5.462493,8.747647,3.333333,5.074953,28,6.04602,False
-2026-10-01,acapulco,Acapulco,Guerrero,Sur,5.403281,0.0,11.58629,6.029685,29,6.04602,False
-2026-10-01,morelia,Morelia,Michoacán,Centro Norte,5.191895,9.803803,9.579365,4.598694,30,6.04602,False
-2026-10-01,ciudad_juarez,Ciudad Juárez,Chihuahua,Norte,5.094547,9.676806,-0.060351,4.565769,31,6.04602,False
-2026-10-01,villahermosa,Villahermosa,Tabasco,Sur,5.049615,5.682628,4.259812,4.976524,32,6.04602,False
-2026-10-01,huatabampo,Huatabampo,Sonora,Norte,5.017846,0.616246,0.0,5.590374,33,6.04602,False
-2026-10-01,chetumal,Chetumal,Quintana Roo,Sur,4.991606,0.0,7.140002,5.593427,34,6.04602,False
-2026-10-01,tlaxcala,Tlaxcala,Tlaxcala,Centro,4.863947,7.349192,7.692308,4.534903,35,6.04602,False
-2026-10-01,guadalajara,Guadalajara,Jalisco,Centro Norte,4.752418,2.999479,10.201272,4.933292,36,6.04602,False
-2026-10-01,oaxaca,Oaxaca,Oaxaca,Sur,4.720439,5.33838,16.771429,4.57077,37,6.04602,False
-2026-10-01,cuernavaca,Cuernavaca,Morelos,Centro,4.691981,5.990911,0.048482,4.5611,38,6.04602,False
-2026-10-01,tijuana,Tijuana,Baja California,Norte,4.156199,4.479857,-1.358113,4.150552,39,6.04602,False
-2026-10-01,monclova,Monclova,Coahuila,Norte,3.873341,0.0,0.006743,4.375045,40,6.04602,False
-2026-10-01,campeche,Campeche,Campeche,Sur,3.545354,6.798899,2.303305,3.118799,41,6.04602,False
-2026-10-01,la_paz,La Paz,Baja California Sur,Centro Norte,3.483311,0.0,-0.066,3.929612,42,6.04602,False
-2026-10-01,tepic,Tepic,Nayarit,Centro Norte,3.195408,0.0,0.0,3.602526,43,6.04602,False
-2026-10-01,mexicali,Mexicali,Baja California,Norte,2.582193,0.0,2.072697,2.904676,44,6.04602,False
-2026-10-01,culiacan,Culiacán,Sinaloa,Centro Norte,1.401507,0.0,0.353547,1.581435,45,6.04602,False
-2026-10-01,merida,Mérida,Yucatán,Sur,0.276573,3.465824,7.829832,-0.166374,46,6.04602,False
+2026-11-01,veracruz,Veracruz,Veracruz,Sur,10.341834,6.362651,0.555767,10.884602,1,6.3991,True
+2026-11-01,chihuahua,Chihuahua,Chihuahua,Norte,10.085613,17.966577,2.81742,9.155567,2,6.3991,True
+2026-11-01,tampico,Tampico,Tamaulipas,Norte,9.868494,4.548529,15.23614,10.499663,3,6.3991,True
+2026-11-01,cortazar,Cortazar,Guanajuato,Centro,9.343373,11.032702,14.368132,9.105859,4,6.3991,True
+2026-11-01,tulancingo,Tulancingo,Hidalgo,Centro,8.696789,16.929593,15.698925,7.65502,5,6.3991,True
+2026-11-01,queretaro,Querétaro,Querétaro,Centro,8.517636,10.948458,1.95122,8.261155,6,6.3991,True
+2026-11-01,tepatitlan,Tepatitlán,Jalisco,Centro Norte,8.196755,3.041564,2.083333,8.860755,7,6.3991,True
+2026-11-01,puebla,Puebla,Puebla,Centro,7.845695,9.529297,7.345285,7.64235,8,6.3991,True
+2026-11-01,torreon,Torreón,Coahuila,Norte,7.682426,4.5285,0.793993,8.109545,9,6.3991,True
+2026-11-01,iguala,Iguala,Guerrero,Sur,7.596698,0.0,11.288402,8.495077,10,6.3991,True
+2026-11-01,cordoba,Córdoba,Veracruz,Sur,7.580514,5.18706,2.0,7.903196,11,6.3991,True
+2026-11-01,durango,Durango,Durango,Centro Norte,7.537701,8.916143,0.0,7.416281,12,6.3991,True
+2026-11-01,leon,León,Guanajuato,Centro,7.38598,7.114429,6.917568,7.422128,13,6.3991,True
+2026-11-01,aguascalientes,Aguascalientes,Aguascalientes,Centro Norte,7.365477,6.65,3.209,7.478807,14,6.3991,True
+2026-11-01,jacona,Jacona,Michoacán,Centro Norte,7.077039,1.147016,7.843137,7.796077,15,6.3991,True
+2026-11-01,hermosillo,Hermosillo,Sonora,Norte,6.963108,5.376012,8.418841,7.166251,16,6.3991,True
+2026-11-01,san_luis_potosi,San Luis Potosí,San Luis Potosí,Centro Norte,6.909346,6.371335,0.0,7.019687,17,6.3991,True
+2026-11-01,colima,Colima,Colima,Centro Norte,6.793225,2.168132,3.095238,7.381874,18,6.3991,True
+2026-11-01,tapachula,Tapachula,Chiapas,Sur,6.75845,0.0,4.219577,7.604695,19,6.3991,True
+2026-11-01,matamoros,Matamoros,Tamaulipas,Norte,6.660724,5.302155,3.545693,6.849401,20,6.3991,True
+2026-11-01,san_andres_tuxtla,San Andrés Tuxtla,Veracruz,Sur,6.56157,7.58918,5.984294,6.441339,21,6.3991,True
+2026-11-01,villahermosa,Villahermosa,Tabasco,Sur,6.260526,5.682628,4.259812,6.345127,22,6.3991,False
+2026-11-01,tehuantepec,Tehuantepec,Oaxaca,Sur,6.216186,4.264706,2.462121,6.476387,23,6.3991,False
+2026-11-01,ciudad_de_mexico_am,Ciudad de México (AM),Ciudad de México,Centro,6.185438,2.926138,1.082526,6.62132,24,6.3991,False
+2026-11-01,oaxaca,Oaxaca,Oaxaca,Sur,6.157407,5.33838,13.150609,6.213671,25,6.3991,False
+2026-11-01,toluca,Toluca,Estado de México,Centro,5.952581,0.0,-0.301724,6.724237,26,6.3991,False
+2026-11-01,huatabampo,Huatabampo,Sonora,Norte,5.890113,4.995331,0.0,6.036945,27,6.3991,False
+2026-11-01,ciudad_jimenez,Ciudad Jiménez,Chihuahua,Norte,5.88259,5.403555,1.735744,5.967195,28,6.3991,False
+2026-11-01,acapulco,Acapulco,Guerrero,Sur,5.797263,0.0,11.58629,6.477384,29,6.3991,False
+2026-11-01,morelia,Morelia,Michoacán,Centro Norte,5.785535,9.803803,9.579365,5.266414,30,6.3991,False
+2026-11-01,monterrey,Monterrey,Nuevo León,Norte,5.762788,10.399565,2.469073,5.216244,31,6.3991,False
+2026-11-01,fresnillo,Fresnillo,Zacatecas,Centro Norte,5.662838,8.081217,4.232804,5.37778,32,6.3991,False
+2026-11-01,ciudad_acuna,Ciudad Acuña,Coahuila,Norte,5.331874,8.747647,3.333333,4.925709,33,6.3991,False
+2026-11-01,chetumal,Chetumal,Quintana Roo,Sur,5.278037,0.0,2e-06,5.952665,34,6.3991,False
+2026-11-01,tlaxcala,Tlaxcala,Tlaxcala,Centro,5.012293,7.349192,7.692308,4.705264,35,6.3991,False
+2026-11-01,guadalajara,Guadalajara,Jalisco,Centro Norte,4.903609,3.000749,9.089268,5.110481,36,6.3991,False
+2026-11-01,cuernavaca,Cuernavaca,Morelos,Centro,4.442522,5.990911,0.048482,4.280042,37,6.3991,False
+2026-11-01,campeche,Campeche,Campeche,Sur,4.421548,6.798899,4.359251,4.10221,38,6.3991,False
+2026-11-01,ciudad_juarez,Ciudad Juárez,Chihuahua,Norte,4.329335,9.676806,-0.060325,3.704567,39,6.3991,False
+2026-11-01,tijuana,Tijuana,Baja California,Norte,4.326524,4.479857,-1.218775,4.34228,40,6.3991,False
+2026-11-01,mexicali,Mexicali,Baja California,Norte,3.907446,0.0,2.072697,4.402621,41,6.3991,False
+2026-11-01,monclova,Monclova,Coahuila,Norte,3.196852,0.0,0.006743,3.608231,42,6.3991,False
+2026-11-01,tepic,Tepic,Nayarit,Centro Norte,3.150601,0.0,0.0,3.553066,43,6.3991,False
+2026-11-01,merida,Mérida,Yucatán,Sur,2.612933,3.465824,7.575258,2.472948,44,6.3991,False
+2026-11-01,la_paz,La Paz,Baja California Sur,Centro Norte,2.524398,0.0,1.013919,2.838769,45,6.3991,False
+2026-11-01,culiacan,Culiacán,Sinaloa,Centro Norte,1.249703,0.0,1.483053,1.403021,46,6.3991,False
