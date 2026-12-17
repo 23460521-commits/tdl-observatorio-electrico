@@ -142,3 +142,7 @@ ejecucion_id,disparador,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,in
 49818375445,schedule,cenace_pend_mda,2026-12-16T14:21:34+00:00,2026-12-16T14:21:38+00:00,4.0,exito,1152,1,
 49818375445,schedule,cenace_pend_mda_manana,2026-12-16T14:21:38+00:00,2026-12-16T14:21:40+00:00,1.61,omitido,0,1,ValueError: Respuesta sin valores (status=ZERO_RESULTS); guardada en 142134Z_mda_manana_g0.json.gz
 49818375445,schedule,banxico_fix,2026-12-16T14:21:40+00:00,2026-12-16T14:21:42+00:00,2.27,exito,7,1,
+50024090766,schedule,inegi_inpp_construccion,2026-12-17T09:47:10+00:00,2026-12-17T09:47:10+00:00,0.0,omitido,0,0,RuntimeError: INEGI se captura los lunes (indice mensual); hoy no toca
+50024090766,schedule,cenace_pend_mda,2026-12-17T09:47:10+00:00,2026-12-17T09:47:13+00:00,3.48,exito,1152,1,
+50024090766,schedule,cenace_pend_mda_manana,2026-12-17T09:47:13+00:00,2026-12-17T09:47:15+00:00,1.57,omitido,0,1,ValueError: Respuesta sin valores (status=ZERO_RESULTS); guardada en 094710Z_mda_manana_g0.json.gz
+50024090766,schedule,banxico_fix,2026-12-17T09:47:15+00:00,2026-12-17T09:47:17+00:00,2.09,exito,8,1,
