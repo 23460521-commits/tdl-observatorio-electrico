@@ -1,11 +1,11 @@
 {
   "estado": "exito",
   "inegi_inpp": {
-    "registros_bronce": 117260,
+    "registros_bronce": 121584,
     "registros_plata": 71976,
     "registros_cuarentena": 24604,
-    "duplicados_identicos_colapsados": 20680,
-    "pct_aceptado": 61.38,
+    "duplicados_identicos_colapsados": 25004,
+    "pct_aceptado": 59.2,
     "cuarentena_por_motivo": [
       {
         "etapa": "formato",
@@ -15,11 +15,11 @@
     ]
   },
   "banxico_sie": {
-    "registros_bronce": 2763,
+    "registros_bronce": 2769,
     "registros_plata": 2506,
     "registros_cuarentena": 0,
-    "duplicados_identicos_colapsados": 257,
-    "pct_aceptado": 90.7,
+    "duplicados_identicos_colapsados": 263,
+    "pct_aceptado": 90.5,
     "cuarentena_por_motivo": []
   },
   "cobertura": {
