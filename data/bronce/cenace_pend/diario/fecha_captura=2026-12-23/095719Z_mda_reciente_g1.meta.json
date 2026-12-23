@@ -1,0 +1,20 @@
+{
+  "url": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MORELIA,LEON/2026/12/20/2026/12/23/JSON",
+  "http_status": 200,
+  "capturado_utc": "2026-12-23T09:57:21.469435+00:00",
+  "zonas_solicitadas": [
+    "MORELIA",
+    "LEON"
+  ],
+  "fecha_inicio": "2026-12-20",
+  "fecha_fin": "2026-12-23",
+  "sistema": "SIN",
+  "proceso": "MDA",
+  "intentos": 1,
+  "fuente": "cenace_pend",
+  "archivo": "095719Z_mda_reciente_g1.json.gz",
+  "bytes": 38169,
+  "sha256": "faf5f9d0742b897e52601a1ebb5be12f277f962b49831cb0cd488ecfd2cc7d84",
+  "user_agent": "TDL-ObservatorioElectricoColima/0.1.0 (proyecto academico TecNM campus Colima; contacto: 23460521@colima.tecnm.mx)",
+  "version_extractor": "0.1.0"
+}
