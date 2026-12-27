@@ -15,11 +15,11 @@
     ]
   },
   "banxico_sie": {
-    "registros_bronce": 2805,
+    "registros_bronce": 2811,
     "registros_plata": 2510,
     "registros_cuarentena": 0,
-    "duplicados_identicos_colapsados": 295,
-    "pct_aceptado": 89.48,
+    "duplicados_identicos_colapsados": 301,
+    "pct_aceptado": 89.29,
     "cuarentena_por_motivo": []
   },
   "cobertura": {
