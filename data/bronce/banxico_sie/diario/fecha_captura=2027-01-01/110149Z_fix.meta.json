@@ -1,0 +1,17 @@
+{
+  "url": "https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718/datos/2026-12-22/2027-01-01",
+  "http_status": 200,
+  "capturado_utc": "2027-01-01T11:03:44.666091+00:00",
+  "series": [
+    "SF43718"
+  ],
+  "fecha_inicio": "2026-12-22",
+  "fecha_fin": "2027-01-01",
+  "intentos": 1,
+  "fuente": "banxico_sie",
+  "archivo": "110149Z_fix.json.gz",
+  "bytes": 529,
+  "sha256": "4dfe9866563c19d201eaaa1e81410943b2a786995f28ead04a98c83e420a33c5",
+  "user_agent": "TDL-ObservatorioElectricoColima/0.1.0 (proyecto academico TecNM campus Colima; contacto: 23460521@colima.tecnm.mx)",
+  "version_extractor": "0.1.0"
+}

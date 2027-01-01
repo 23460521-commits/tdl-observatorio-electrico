@@ -202,3 +202,7 @@ ejecucion_id,disparador,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,in
 52951370683,schedule,cenace_pend_mda,2026-12-31T10:52:25+00:00,2026-12-31T10:52:30+00:00,4.73,exito,1152,1,
 52951370683,schedule,cenace_pend_mda_manana,2026-12-31T10:52:30+00:00,2026-12-31T10:52:32+00:00,1.58,omitido,0,1,ValueError: Respuesta sin valores (status=ZERO_RESULTS); guardada en 105225Z_mda_manana_g0.json.gz
 52951370683,schedule,banxico_fix,2026-12-31T10:52:32+00:00,2026-12-31T10:52:34+00:00,2.68,exito,7,1,
+53129119736,schedule,inegi_inpp_construccion,2027-01-01T11:01:49+00:00,2027-01-01T11:01:49+00:00,0.0,omitido,0,0,RuntimeError: INEGI se captura los lunes (indice mensual); hoy no toca
+53129119736,schedule,cenace_pend_mda,2027-01-01T11:01:49+00:00,2027-01-01T11:03:23+00:00,93.71,fallo,0,3,"RuntimeError: Sin respuesta valida de https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MORELIA,LEON/2026/12/29/2027/01/01/JSON tras 3 intentos (ReadTimeout: HTTPSConnectionPool(host='ws01.cenace.gob.mx', port=8082): Read timed out. (read timeout=30))"
+53129119736,schedule,cenace_pend_mda_manana,2027-01-01T11:03:23+00:00,2027-01-01T11:03:44+00:00,21.3,omitido,0,1,ValueError: Respuesta sin valores (status=ZERO_RESULTS); guardada en 110149Z_mda_manana_g0.json.gz
+53129119736,schedule,banxico_fix,2027-01-01T11:03:44+00:00,2027-01-01T11:03:46+00:00,2.26,exito,7,1,
